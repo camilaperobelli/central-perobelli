@@ -1,10 +1,7 @@
-CENTRAL PEROBELLI — PROTÓTIPO 3
+CENTRAL PEROBELLI V4 — DEMONSTRAÇÃO
 
-Agora utiliza o emblema dourado fornecido pela Camila no menu lateral e nos ícones do aplicativo.
+Envie os seis arquivos desta pasta para a RAIZ do repositório central-perobelli no GitHub, substituindo index.html, manifest.webmanifest e sw.js existentes. Os PNGs devem ficar na mesma lista que index.html, sem subpastas.
 
-1. Extraia o ZIP inteiro.
-2. Abra index.html para conferir o visual.
-3. A instalação como aplicativo só ficará disponível após publicação em HTTPS (ou localhost).
+A tela de login é SOMENTE VISUAL. O botão Explorar demonstração não verifica e-mail ou senha. NÃO use dados reais de clientes.
 
-Este protótipo usa somente dados fictícios, sem login, sincronização ou acesso aos PDFs reais.
-Não substitui nem altera a V12.1 e seu banco de dados.
+A versão V12.1 e seu banco local não são afetados.
