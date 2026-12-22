@@ -1,0 +1,10 @@
+CENTRAL PEROBELLI — PROTÓTIPO 3
+
+Agora utiliza o emblema dourado fornecido pela Camila no menu lateral e nos ícones do aplicativo.
+
+1. Extraia o ZIP inteiro.
+2. Abra index.html para conferir o visual.
+3. A instalação como aplicativo só ficará disponível após publicação em HTTPS (ou localhost).
+
+Este protótipo usa somente dados fictícios, sem login, sincronização ou acesso aos PDFs reais.
+Não substitui nem altera a V12.1 e seu banco de dados.
